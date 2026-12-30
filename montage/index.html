@@ -7,15 +7,14 @@
 *{box-sizing:border-box}
 html,body{margin:0;background:#0b0b0c;color:#ececea;font:400 17px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{min-height:100vh;min-height:100dvh;display:flex;justify-content:center;align-items:center;gap:28px;padding:28px}
-figure{margin:0;width:min(30vw,calc((100vh - 110px)*9/16))}
+figure{margin:0;width:min(30vw,calc((100vh - 56px)*9/16))}
 video{display:block;width:100%;aspect-ratio:9/16;background:#000;border-radius:12px}
-figcaption{padding-top:12px}
 @media (max-width:700px){main{flex-direction:column;gap:36px;padding:16px 16px 40px}figure{width:100%;max-width:460px}}
 </style></head>
 <body><main>
-<figure><video src="vrach.mp4" poster="vrach.jpg" controls playsinline preload="metadata"></video><figcaption>Врач в кадре: субтитры, схемы, вставки</figcaption></figure>
-<figure><video src="chasy.mp4" poster="chasy.jpg" controls playsinline preload="metadata"></video><figcaption>Реклама часов: монтаж и графика</figcaption></figure>
-<figure><video src="treyler.mp4" poster="treyler.jpg" controls playsinline preload="metadata"></video><figcaption>Как собирается трейлер</figcaption></figure>
+<figure><video src="vrach.mp4" poster="vrach.jpg" controls playsinline preload="metadata"></video></figure>
+<figure><video src="chasy.mp4" poster="chasy.jpg" controls playsinline preload="metadata"></video></figure>
+<figure><video src="treyler.mp4" poster="treyler.jpg" controls playsinline preload="metadata"></video></figure>
 </main>
 <script>
 var v=[].slice.call(document.querySelectorAll('video'));
